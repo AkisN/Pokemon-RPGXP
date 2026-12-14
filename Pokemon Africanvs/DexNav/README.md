@@ -16,3 +16,8 @@ A standalone Windows application for Pokémon Africanvs Definitive Edition.
 ## Developer
 
 AkisN
+
+## Download
+
+[![Download DexNav v2.2](https://img.shields.io/badge/Download-DexNav_v2.2-brightgreen?style=for-the-badge)](https://github.com/AkisN/Pokemon-RPGXP/releases/download/Africanvs-DexNav-v2.2/Africanvs_DexNav_2_2_Setup.exe)
+
