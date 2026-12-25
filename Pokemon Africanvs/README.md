@@ -28,6 +28,14 @@ AkisN
 
 This is an unofficial fan-made project.
 
+## Enhanced Patch v1.6.1
+
+- Complete Pokédex with all 1,042 Pokémon species.
+- Global Pokémon search.
+- INFO, AREA, FORMS and EVO pages.
+- All previous patch improvements included.
+- No previous patches required.
+
 ## Enhanced Patch Download
 
-[![Download Patch v1.6](https://img.shields.io/badge/Download-Patch_v1.6-brightgreen?style=for-the-badge)](https://github.com/AkisN/Pokemon-RPGXP/releases/download/enhanced-patch-v1.6/Africanvs_Enhanced_Patch_1.6.exe)
+[![Download Patch v1.6.1](https://img.shields.io/badge/Download-Patch_v1.6.1-brightgreen?style=for-the-badge)](https://github.com/AkisN/Pokemon-RPGXP/releases/download/enhanced-patch-v1.6.1/Africanvs_Enhanced_Patch_1.6.1.exe)
