@@ -41,7 +41,7 @@ Unofficial improvements for Pokémon Africanvs Definitive Edition.
 
 1. Close the game and back up your save.
 2. Download and run the installer.
-3. Select the main game folder.
+3. Select the main game folder containing Game.exe and the Data folder. Do not select Game.exe itself or the Data subfolder.
 4. Launch the game normally after installation.
 
 This cumulative update retains previous patch improvements.
