@@ -31,7 +31,7 @@ DexNav remains under active development.
 
 [Project Information](Pokemon%20Africanvs/DexNav)
 
-[![Download](https://img.shields.io/badge/Download-DexNav_v2.3-brightgreen?style=for-the-badge)](https://github.com/AkisN/Pokemon-RPGXP/releases/download/dexnav-v2.3/Africanvs_DexNav_2_3_Setup.exe)
+[![Download](https://img.shields.io/badge/Download-DexNav_v2.3.1-brightgreen?style=for-the-badge)](https://github.com/AkisN/Pokemon-RPGXP/releases/download/dexnav-v2.3.1/Africanvs_DexNav_2_3_1_Setup.exe)
 
 ---
 
