@@ -15,7 +15,7 @@ A standalone Windows application for Pokémon Africanvs Definitive Edition.
 
 ## What's New in v2.3.1
 
-- Compatible with Enhanced Patch v1.6
+- Designed for Enhanced Patch v1.6; v1.6.1 retains the encounter improvements.
 - Updated 67 encounter entries across 24 encounter tables
 - Improved encounter rates for 27 rare Pokémon
 - Cleaner application title and header
