@@ -11,7 +11,7 @@ Unofficial improvements for Pokémon Africanvs Definitive Edition.
 - Event-exclusive Pokémon availability
 - Improved Pokédex completion
 
-## What's New in v1.6.1
+## What's New in v1.7
 
 - Unified Pokédex containing all 1,042 Pokémon species.
 - Complete Pokédex available directly from the game menu.
@@ -60,7 +60,7 @@ No previous patch installation is required.
 
 ## Companion Application
 
-[Download DexNav v2.3.1](https://github.com/AkisN/Pokemon-RPGXP/releases/tag/dexnav-v2.3.1)
+[Download DexNav v2.4](https://github.com/AkisN/Pokemon-RPGXP/releases/tag/dexnav-v2.4)
 
 ## Developer
 
@@ -72,5 +72,5 @@ This is an unofficial fan-made patch.
 
 ## Download
 
-[![Download Patch v1.6.1](https://img.shields.io/badge/Download-Patch_v1.6.1-brightgreen?style=for-the-badge)](https://github.com/AkisN/Pokemon-RPGXP/releases/download/enhanced-patch-v1.6.1/Africanvs_Enhanced_Patch_1.6.1.exe)
+[![Download Patch v1.7](https://img.shields.io/badge/Download-Patch_v1.7-brightgreen?style=for-the-badge)](https://github.com/AkisN/Pokemon-RPGXP/releases/download/enhanced-patch-v1.7/Africanvs_Enhanced_Patch_1.7.exe)
 
