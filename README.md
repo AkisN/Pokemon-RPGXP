@@ -12,14 +12,14 @@ A collection of unofficial patches, companion applications and quality-of-life i
 
 ### DexNav
 
-![Version](https://img.shields.io/badge/Version-2.3.1-blue)
+![Version](https://img.shields.io/badge/Version-2.4-blue)
 
 A standalone Pokémon encounter and collection tracking application.
 
 ![Development](https://img.shields.io/badge/Development-Active-brightgreen)
 ![Updated](https://img.shields.io/badge/Updated-December_2026-orange)
 
-**Latest Update — v2.3.1: All Maps and Encounter Update**
+**Latest Update — v2.4: All Maps and Encounter Update**
 
 - Expanded Pokémon encounter database.
 - Added missing towns and cities.
@@ -31,17 +31,17 @@ DexNav remains under active development.
 
 [Project Information](Pokemon%20Africanvs/DexNav)
 
-[![Download](https://img.shields.io/badge/Download-DexNav_v2.3.1-brightgreen?style=for-the-badge)](https://github.com/AkisN/Pokemon-RPGXP/releases/download/dexnav-v2.3.1/Africanvs_DexNav_2_3_1_Setup.exe)
+[![Download](https://img.shields.io/badge/Download-DexNav_v2.4-brightgreen?style=for-the-badge)](https://github.com/AkisN/Pokemon-RPGXP/releases/download/dexnav-v2.4/Africanvs_DexNav_2_4_Setup.exe)
 
 ---
 
 ### Enhanced Patch
 
-![Version](https://img.shields.io/badge/Version-1.6.1-blue)
+![Version](https://img.shields.io/badge/Version-1.7-blue)
 
 An unofficial enhancement patch focused on translation, Pokémon availability and Pokédex improvements.
 
-**Latest Update — v1.6.1: Complete Pokédex**
+**Latest Update — v1.7: Complete Pokédex**
 
 - Unified Pokédex with all 1,042 Pokémon species.
 - Global Pokémon search using F5.
@@ -51,7 +51,7 @@ An unofficial enhancement patch focused on translation, Pokémon availability an
 
 [Project Information](Pokemon%20Africanvs/Unofficial%20Patch)
 
-[![Download](https://img.shields.io/badge/Download-Patch_v1.6.1-brightgreen?style=for-the-badge)](https://github.com/AkisN/Pokemon-RPGXP/releases/download/enhanced-patch-v1.6.1/Africanvs_Enhanced_Patch_1.6.1.exe)
+[![Download](https://img.shields.io/badge/Download-Patch_v1.7-brightgreen?style=for-the-badge)](https://github.com/AkisN/Pokemon-RPGXP/releases/download/enhanced-patch-v1.7/Africanvs_Enhanced_Patch_1.7.exe)
 
 ---
 
