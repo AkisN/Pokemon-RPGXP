@@ -12,13 +12,26 @@ A collection of unofficial patches, companion applications and quality-of-life i
 
 ### DexNav
 
-![Version](https://img.shields.io/badge/Version-2.2-blue)
+![Version](https://img.shields.io/badge/Version-2.3-blue)
 
 A standalone Pokémon encounter and collection tracking application.
 
+![Development](https://img.shields.io/badge/Development-Active-brightgreen)
+![Updated](https://img.shields.io/badge/Updated-December_2026-orange)
+
+**Latest Update — v2.3: All Maps Update**
+
+- Expanded Pokémon encounter database.
+- Added missing towns and cities.
+- Improved fishing and surfing encounter coverage.
+- Fixed completed-location filtering.
+- Seamless upgrades with collection progress preserved.
+
+DexNav remains under active development.
+
 [Project Information](Pokemon%20Africanvs/DexNav)
 
-[![Download](https://img.shields.io/badge/Download-DexNav_v2.2-brightgreen?style=for-the-badge)](https://github.com/AkisN/Pokemon-RPGXP/releases/download/Africanvs-DexNav-v2.2/Africanvs_DexNav_2_2_Setup.exe)
+[![Download](https://img.shields.io/badge/Download-DexNav_v2.3-brightgreen?style=for-the-badge)](https://github.com/AkisN/Pokemon-RPGXP/releases/download/dexnav-v2.3/Africanvs_DexNav_2_3_Setup.exe)
 
 ---
 
