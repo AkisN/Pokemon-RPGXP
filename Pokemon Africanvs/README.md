@@ -27,3 +27,7 @@ AkisN
 ## Disclaimer
 
 This is an unofficial fan-made project.
+
+## Enhanced Patch Download
+
+[![Download Patch v1.6](https://img.shields.io/badge/Download-Patch_v1.6-brightgreen?style=for-the-badge)](https://github.com/AkisN/Pokemon-RPGXP/releases/download/enhanced-patch-v1.6/Africanvs_Enhanced_Patch_1.6.exe)
