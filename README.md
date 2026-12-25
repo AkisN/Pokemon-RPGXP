@@ -43,7 +43,7 @@ An unofficial enhancement patch focused on translation, Pokémon availability an
 
 [Project Information](Pokemon%20Africanvs/Unofficial%20Patch)
 
-[![Download](https://img.shields.io/badge/Download-Patch_v1.5.1-brightgreen?style=for-the-badge)](https://github.com/AkisN/Pokemon-RPGXP/releases/download/Africanvs-Patch-v1.5.1/Africanvs_Enhanced_Patch_1.5.1.exe)
+[![Download](https://img.shields.io/badge/Download-Patch_v1.6-brightgreen?style=for-the-badge)](https://github.com/AkisN/Pokemon-RPGXP/releases/download/enhanced-patch-v1.6/Africanvs_Enhanced_Patch_1.6.exe)
 
 ---
 
