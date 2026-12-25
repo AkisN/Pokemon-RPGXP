@@ -11,6 +11,46 @@ Unofficial improvements for Pokémon Africanvs Definitive Edition.
 - Event-exclusive Pokémon availability
 - Improved Pokédex completion
 
+## What's New in v1.6
+
+- Speed Boost: 1x, 2x and 3x speed.
+- Four-direction Toolbelt for registered key items.
+- Controller support through JoyToKey.
+- Portable Cult Map with defeated dungeon indicators.
+- New Pokedex EVO page with evolution requirements.
+- Improved encounter rates for 27 Pokemon.
+- Rebalanced 24 encounter tables.
+- Improved egg generation and hatching.
+- Fly functionality.
+- Good Rod in Cartago Nova.
+- Super Rod in Siracusa.
+- Fishing dialogue fixes.
+- Achievements and Options corrections.
+- Automatic installation backups and restoration.
+
+## Controls
+
+| Key | Function |
+| --- | --- |
+| Backtick | Cycle game speed |
+| Z / F5 | Open Toolbelt |
+| Directional keys | Select registered key item |
+| Controller X | Open Toolbelt when mapped to Z |
+
+## Installation
+
+1. Close the game and back up your save.
+2. Download and run the installer.
+3. Select the main game folder.
+4. Launch the game normally after installation.
+
+This cumulative update retains previous patch improvements.
+No previous patch installation is required.
+
+## Companion Application
+
+[Download DexNav v2.3.1](https://github.com/AkisN/Pokemon-RPGXP/releases/tag/dexnav-v2.3.1)
+
 ## Developer
 
 AkisN
@@ -21,5 +61,5 @@ This is an unofficial fan-made patch.
 
 ## Download
 
-[![Download Patch v1.5.1](https://img.shields.io/badge/Download-Patch_v1.5.1-brightgreen?style=for-the-badge)](https://github.com/AkisN/Pokemon-RPGXP/releases/download/Africanvs-Patch-v1.5.1/Africanvs_Enhanced_Patch_1.5.1.exe)
+[![Download Patch v1.6](https://img.shields.io/badge/Download-Patch_v1.6-brightgreen?style=for-the-badge)](https://github.com/AkisN/Pokemon-RPGXP/releases/download/enhanced-patch-v1.6/Africanvs_Enhanced_Patch_1.6.exe)
 
