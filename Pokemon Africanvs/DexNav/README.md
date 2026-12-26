@@ -13,9 +13,9 @@ A standalone Windows application for Pokémon Africanvs Definitive Edition.
 - Automatic progress saving
 - 100% collection tracking
 
-## What's New in v2.4
+## What's New in v2.5
 
-- Designed for Enhanced Patch v1.6; v1.7 retains the encounter improvements.
+- Updated for Enhanced Patch v1.8, including corrected Pokémon evolution information.
 - Updated 67 encounter entries across 24 encounter tables
 - Improved encounter rates for 27 rare Pokémon
 - Cleaner application title and header
@@ -35,4 +35,4 @@ AkisN
 
 ## Download
 
-[![Download DexNav v2.4](https://img.shields.io/badge/Download-DexNav_v2.4-brightgreen?style=for-the-badge)](https://github.com/AkisN/Pokemon-RPGXP/releases/download/dexnav-v2.4/Africanvs_DexNav_2_4_Setup.exe)
+[![Download DexNav v2.5](https://img.shields.io/badge/Download-DexNav_v2.5-brightgreen?style=for-the-badge)](https://github.com/AkisN/Pokemon-RPGXP/releases/download/dexnav-v2.5/Africanvs_DexNav_2_5_Setup.exe)
