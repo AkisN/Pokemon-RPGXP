@@ -37,11 +37,11 @@ DexNav remains under active development.
 
 ### Enhanced Patch
 
-![Version](https://img.shields.io/badge/Version-1.7-blue)
+![Version](https://img.shields.io/badge/Version-1.8-blue)
 
 An unofficial enhancement patch focused on translation, Pokémon availability and Pokédex improvements.
 
-**Latest Update — v1.7: Complete Pokédex**
+**Latest Update — v1.8: Complete Pokédex**
 
 - Unified Pokédex with all 1,042 Pokémon species.
 - Global Pokémon search using F5.
@@ -51,7 +51,7 @@ An unofficial enhancement patch focused on translation, Pokémon availability an
 
 [Project Information](Pokemon%20Africanvs/Unofficial%20Patch)
 
-[![Download](https://img.shields.io/badge/Download-Patch_v1.7-brightgreen?style=for-the-badge)](https://github.com/AkisN/Pokemon-RPGXP/releases/download/enhanced-patch-v1.7/Africanvs_Enhanced_Patch_1.7.exe)
+[![Download](https://img.shields.io/badge/Download-Patch_v1.8-brightgreen?style=for-the-badge)](https://github.com/AkisN/Pokemon-RPGXP/releases/download/enhanced-patch-v1.8/Africanvs_Enhanced_Patch_1.8.exe)
 
 ---
 
