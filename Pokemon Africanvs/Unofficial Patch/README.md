@@ -60,7 +60,7 @@ No previous patch installation is required.
 
 ## Companion Application
 
-[Download DexNav v2.4](https://github.com/AkisN/Pokemon-RPGXP/releases/tag/dexnav-v2.4)
+[Download DexNav v2.5](https://github.com/AkisN/Pokemon-RPGXP/releases/tag/dexnav-v2.5)
 
 ## Developer
 
