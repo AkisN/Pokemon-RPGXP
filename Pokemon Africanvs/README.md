@@ -14,7 +14,7 @@ A standalone Pokémon encounter and collection tracking application.
 - Automatic collection progress saving
 - Updated encounter data for Enhanced Patch v1.6
 
-[![Download DexNav v2.4](https://img.shields.io/badge/Download-DexNav_v2.4-brightgreen?style=for-the-badge)](https://github.com/AkisN/Pokemon-RPGXP/releases/download/dexnav-v2.4/Africanvs_DexNav_2_4_Setup.exe)
+[![Download DexNav v2.5](https://img.shields.io/badge/Download-DexNav_v2.5-brightgreen?style=for-the-badge)](https://github.com/AkisN/Pokemon-RPGXP/releases/download/dexnav-v2.5/Africanvs_DexNav_2_5_Setup.exe)
 
 ### Unofficial Patch
 
